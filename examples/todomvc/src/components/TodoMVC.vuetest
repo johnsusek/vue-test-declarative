@@ -1,0 +1,13 @@
+<tests for="@/components/TodoMVC.vue">
+  <it will="render message correctly" v-bind:props="props">
+    <expect text to-match="Welcome!" />
+  </it>
+</tests>
+
+<script>
+let context = {
+  props: {
+    msg: 'Welcome!',
+  }
+};
+</script>

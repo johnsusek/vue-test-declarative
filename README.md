@@ -27,6 +27,8 @@ More details are available in the [API Docs](https://github.com/johnsusek/vue-te
 
 ## Examples
 
+[examples/todomvc](examples/todomvc) is a Vue CLI TodoMVC app that installs this package from the repo root (`file:../..`). Its test is `src/components/TodoMVC.vuetest`, next to the component.
+
 ### Props
 
 For this example, we'll test the `HelloWorld` component from the [default vue-cli template](https://github.com/vuejs/vue-cli/blob/master/packages/@vue/cli-service/generator/template/src/components/HelloWorld.vue) that we've all seen when starting a new project. 

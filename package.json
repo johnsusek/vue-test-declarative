@@ -8,6 +8,11 @@
     "url": "https://github.com/johnsusek/vue-test-declarative.git"
   },
   "license": "MIT",
+  "files": [
+    "bin",
+    "scripts",
+    "src"
+  ],
   "bin": {
     "vue-test-declarative": "bin/run.js"
   },
